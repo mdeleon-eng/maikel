@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="iX4yQ]Q)ihYUs)gx3_~h" x="0" y="0"><statement name="HANDLER"><block type="device_print_message" id="|W#{TQ5h,%v85rNzjogJ"><value name="text"><shadow type="text" id="W*4N!79O_57bL1MDO=%N"><field name="TEXT">Hola!</field></shadow></value><next><block type="device_pause" id="]l?C-u!]([}+8Uv:DoP|"><value name="pause"><shadow type="timePicker" id="c[3m{{s|Jk9d}RfGK_`e"><field name="ms">100</field></shadow></value><next><block type="basic_show_icon" id="/q6.58zZx,xFGE=A$THt"><field name="i">IconNames.Heart</field></block></next></block></next></block></statement></block><block type="device_button_event" id="@[U9bKz%5,X+X]j)?$l*" x="280" y="205"><field name="NAME">Button.A</field></block><block type="device_build_big_image" id="zbC[KYI;Ds8XpggFQco=" disabled-reasons="pxt_automatic_disabled" x="271" y="307"><field name="LEDS">`
+        . . . . . . . . . . 
+        . . . . . . . . . . 
+        . . . . . . . . . . 
+        . . . . . . . . . . 
+        . . . . . . . . . .
+        `</field></block></xml>
